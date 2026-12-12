@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "incremental-dubbing",
+  "displayName": "Incremental Dubbing",
+  "version": "1.0.0",
+  "description": "Create multilingual MP4 videos with pinned voice guides, continuous background beds and zero-cost reuse of unchanged audio windows.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "PixVoxa",
+    "url": "https://pixvoxa.com"
+  },
+  "homepage": "https://pixvoxa.com/en/mcp",
+  "keywords": [
+    "creative",
+    "productivity",
+    "projects"
+  ],
+  "skills": "./skills/",
+  "suggestedPrompts": [
+    "Create an English version of this tutorial with its music preserved. Quote the affected windows first.",
+    "I changed one subtitle sentence. Reuse my last version and regenerate only the affected window.",
+    "Export the finished Japanese MP4, audio track, target subtitles and project manifest."
+  ],
+  "license": "MIT"
+}

@@ -6,7 +6,7 @@ description: Create multilingual video dubs using Audio Create 1.5 zero-SRT dire
 # Multilingual Video Dubbing (Audio Create 1.5)
 
 1. Connect `/mcp/dubbing`. Call `creative_account_get` to inspect the catalog, balance, and reservations. Reuse an existing project via `creative_projects_list` / `creative_projects_context`, or create one (`sampleKind: dubbing` clones the starter tutorial).
-2. Upload the source spoken video (4â€“360s, MP4/MOV with audio) via `creative_assets_prepare` + `scripts/upload-batch.mjs` + `creative_assets_complete`, or `creative_assets_import_url`. Poll inspection before quoting.
+2. Upload the source spoken video (4–360s, MP4/MOV with audio) via `creative_assets_prepare` + `scripts/upload-batch.mjs` + `creative_assets_complete`, or `creative_assets_import_url`. Poll inspection before quoting.
 3. Choose the best entry path for the user:
    - **Zero-SRT Direct Video Dubbing (Fastest)**: When the user has a video without SRT subtitles, call `dub_quote` with `directSourceAssetId`, `languages` (up to 3), `dialogueEnhancement`, and optional `glossary`. Submitting `dub_generate` produces the dubbed MP4 + audio AND automatically persists `subtitles_source.srt` & `subtitles.srt` as a `dub_versions` v1 baseline for future incremental edits!
    - **Explicit Multi-Track Stem Separation (up to 6 tracks)**: When the user wants isolated vocals, BGM, SFX, or ambience for fine mixing, call `dub_quote` with `separateSourceAssetId` and optional `trackPrompt`.
